@@ -1,4 +1,4 @@
-# DeskPet-S3 (`pp`)
+# DeskPet-S3 (`esp32-s3-desk-pet`)
 
 An interactive **ESP32-S3** smart desk companion featuring a 128×64 I2C OLED display with parametric eye morphing, MPU6050 motion sensing, internal capacitive touch, haptic & audio feedback, a real-time WebSocket PWA dashboard, Wi-Fi Captive Portal, live weather/NTP sync, and authenticated Web OTA updates.
 
